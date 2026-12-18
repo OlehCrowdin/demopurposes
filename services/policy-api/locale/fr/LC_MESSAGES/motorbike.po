@@ -12,59 +12,59 @@ msgstr ""
 "X-Crowdin-File: /main/services/policy-api/locale/en/LC_MESSAGES/motorbike.po\n"
 "X-Crowdin-File-ID: 11971\n"
 "Language-Team: French\n"
-"PO-Revision-Date: 2026-12-18 09:59\n"
+"PO-Revision-Date: 2026-12-18 10:08\n"
 
 #. Button that opens the next step of a form
 #: app/forms.py:12
 msgid "Next"
-msgstr ""
+msgstr "Suivant"
 
 #. Amount the customer pays before the insurance pays
 #: app/policy/motorbike.py:22
 msgid "Deductible"
-msgstr ""
+msgstr "Franchise"
 
 #. Monthly fee on the policy, NOT charging a battery
 #: app/billing.py:8
 msgctxt "billing"
 msgid "Charge"
-msgstr ""
+msgstr "Prélèvement"
 
 #. Button: start charging the battery of an electric motorbike
 #: app/policy/motorbike.py:47
 msgctxt "battery"
 msgid "Charge"
-msgstr ""
+msgstr "Prélèvement"
 
 #. Product tier name (DE: Premium), not the price of the policy
 #: app/plans.py:9
 msgctxt "plan"
 msgid "Premium"
-msgstr ""
+msgstr "Formule Premium"
 
 #: app/policy/motorbike.py:5
 msgid "Your motorbike policy"
-msgstr ""
+msgstr "Votre contrat d’assurance moto"
 
 #: app/policy/motorbike.py:30
 msgid "Helmet and riding gear"
-msgstr ""
+msgstr "Casque et équipement du motard"
 
 #: app/policy/motorbike.py:31
 msgid "Theft protection"
-msgstr ""
+msgstr "Protection contre le vol"
 
 #. Number of riders covered by the policy
 #: app/policy/motorbike.py:38
 #, python-format
 msgid "%(count)d rider"
 msgid_plural "%(count)d riders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d conducteur"
+msgstr[1] "%(count)d conducteurs"
 
 #. Engine displacement, e.g. "125 cc"
 #: app/policy/motorbike.py:52
 #, python-format
 msgid "Engine size: %(cc)s cc"
-msgstr ""
+msgstr "Cylindrée : %(cc)s cm³"
 
