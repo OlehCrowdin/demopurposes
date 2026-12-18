@@ -1,0 +1,26 @@
+{
+  "actions": {
+    "next": "Next"
+  },
+  "policy": {
+    "title": "Your car policy",
+    "deductible": "Deductible",
+    "comprehensive": "Comprehensive cover · next payment {date}"
+  },
+  "billing": {
+    "charge": "Charge"
+  },
+  "ev": {
+    "charge": "Charge",
+    "batteryLevel": "Battery at {percent}%"
+  },
+  "plans": {
+    "premium": "Premium"
+  },
+  "drivers": {
+    "count": "{count, plural, one {# driver} other {# drivers}}"
+  },
+  "vehicle": {
+    "plate": "Licence plate"
+  }
+}
