@@ -22,5 +22,118 @@
   },
   "vehicle": {
     "plate": "Kfz-Kennzeichen"
-  }
+  },
+  "🇮🇳": "🇮🇳",
+  "Customer": "Kunde",
+  "View Profile": "Profil ansehen",
+  "ALISON ID: 199232067": "ALISON-ID: 199232067 ",
+  "YOUR DASHBOARD": "DEIN DASHBOARD",
+  "Courses &amp; Certificates": "Kurse &amp; Zertifikate",
+  "Stats &amp; Activity": "Statistik &amp; Aktivität",
+  "Achievements": "Erfolge",
+  "For You": "Für dich",
+  "PSYCHOMETRICS": "PSYCHOMETRIE",
+  "JOBS AND CAREER TOOLS": "JOBS & KARRIERETOOLS",
+  "Stats and Activity": "Statistik und Aktivität",
+  "You’re building skills, growing your potential, &amp; making great progress": {
+    " See how far you’ve come and get inspired for what’s next": {
+      "": "Du entwickelst deine Fähigkeiten, entfaltest dein Potenzial &amp; machst tolle Fortschritte. Sieh, wie weit du schon gekommen bist, und hol dir Anregungen für deinen nächsten Schritt."
+    }
+  },
+  "12": "12",
+  "Skills In Progress": "Fähigkeiten im Aufbau",
+  "You're actively developing 12 skills": {
+    " Learners in your country typically have 8 skills": {
+      " Keep building your expertise!": "Du baust gerade 12 Fähigkeiten aus. Lernende in deinem Land kommen typischerweise auf 8 Fähigkeiten. Bleib dran und vertiefe dein Können!"
+    }
+  },
+  "Continue Learning": "Weiterlernen",
+  "1 of 2": "1 von 2",
+  "Courses Completed": "Abgeschlossene Kurse",
+  "12,000+": "12.000+",
+  "Jobs Matches": "Passende Jobs",
+  "3 Days": "3 Tage",
+  "Current Streak": "Aktuelle Lernserie",
+  "Your Career Growth": "Deine berufliche Entwicklung",
+  "Verified Skills": "Bestätigte Fähigkeiten",
+  "5/12": "5/12",
+  "You’ve <b>verified 5 skills</b> so far, joining 8,500 learners building expertise in the same areas": {
+    "": "Du hast bisher <b>5 Fähigkeiten bestätigt</b>. Wie du vertiefen 8.500 Lernende ihr Können in denselben Bereichen."
+  },
+  "Professional Profile": "Berufsprofil",
+  "70%": "70 %",
+  "24% of learners transitioned careers and got a job<span id=\"0\"> </span>interview<span id=\"1\">": {
+    "</span><b id=\"2\">\u2028Complete your profile</b><span id=\"3\"> and showcase your skills to recruiters": {
+      " </span>": "24 % der Lernenden haben sich beruflich neu orientiert und wurden zu einem<span id=\"0\"> </span>Vorstellungsgespräch eingeladen<span id=\"1\">.</span><b id=\"2\">\u2028Vervollständige dein Profil</b><span id=\"3\"> und zeig Personalverantwortlichen, was du kannst. </span>"
+    }
+  },
+  "Psychometrics": "Psychometrie",
+  "Learn More": "Mehr erfahren",
+  "Total Complete": "Abgeschlossene Tests",
+  "1/6": "1/6",
+  "You’ve completed 1/6 assessments!<span id=\"0\"> You’re among 300,000 professionals unlocking deeper insights into their abilities": {
+    "  </span>": "Du hast 1 von 6 Tests abgeschlossen!<span id=\"0\"> Zusammen mit 300.000 Berufstätigen lernst du deine Fähigkeiten besser kennen.  </span>"
+  },
+  "Verbal Aptitude Test": "Test zum sprachlogischen Denken",
+  "Start Now": "Jetzt starten",
+  "Abstract Aptitude Test": "Test zum abstrakten Denken",
+  "English Proficiency Test": "Englisch-Sprachtest",
+  "Workplace Personality \u2028Assessment": "Persönlichkeitstest \u2028für den Beruf",
+  "Welliba Mental Health \u2028Assessment": "Welliba-Test \u2028zur psychischen Gesundheit",
+  "Numeric Aptitude Test": "Test zum numerischen Denken",
+  "View Results": "Ergebnisse ansehen",
+  "See Less": "Weniger anzeigen",
+  "Hours Spent Learning": "Lernstunden",
+  "Last 7 days": "Letzte 7 Tage",
+  "Monthly": "Monatlich",
+  "Jan": "Jan",
+  "Feb": "Feb",
+  "Mar": "Mär",
+  "Apr": "Apr",
+  "May": "Mai",
+  "Jun": "Jun",
+  "15 Hr": {
+    "": "15 h"
+  },
+  "10 Hr": {
+    "": "10 h"
+  },
+  "5 Hr": {
+    "": "5 h"
+  },
+  "1 Hr": {
+    "": "1 h"
+  },
+  "Information Technology": "IT",
+  "Personal Development": "Persönliche Entwicklung",
+  "Languages": "Sprachen",
+  "⭐ <span id=\"0\">Information Technology, Personal Development </span><span id=\"1\">and</span><span id=\"2\"> Languages</span> is your fastest-growing area of progress": {
+    " <span id=\"3\">23,000 other learners</span> are also growing with you in this field": {
+      "": "⭐ In den Bereichen <span id=\"0\">IT, Persönliche Entwicklung </span><span id=\"1\">und</span><span id=\"2\"> Sprachen</span> machst du am schnellsten Fortschritte. <span id=\"3\">23.000 weitere Lernende</span> entwickeln sich dort gemeinsam mit dir weiter."
+    }
+  },
+  "Your Learning Metrics": "Deine Lernkennzahlen",
+  "All Time": "Gesamtzeitraum",
+  "Worldwide": "Weltweit",
+  "Avg": {
+    " Learner": "Durchschnitt",
+    " Course Assessment Score": "Ø Ergebnis bei Kurstests"
+  },
+  "You": "Du",
+  "Course Start to Completion Rate": "Abschlussquote begonnener Kurse",
+  "44%": "44 %",
+  "41%": "41 %",
+  "88%": "88 %",
+  "91%": "91 %",
+  "Set A Weekly Study Reminder": "Wöchentliche Lernerinnerung einrichten",
+  "Study reminders boost course completion by 14%": {
+    " Set yours to stay on track": {
+      "": "Lernerinnerungen erhöhen die Kursabschlussquote um 14 %. Richte sie ein, damit du dranbleibst."
+    }
+  },
+  "Set Study Reminders": "Lernerinnerungen einrichten",
+  "Discover Careers": "Berufe entdecken",
+  "More": "Mehr",
+  "Claim Your Certificates": "Zertifikate sichern",
+  "EMPOWER YOURSELF": "ENTFALTE DEIN POTENZIAL"
 }
