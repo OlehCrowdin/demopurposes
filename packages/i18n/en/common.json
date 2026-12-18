@@ -1,0 +1,20 @@
+{
+  "actions": {
+    "next": "Next",
+    "back": "Back",
+    "save": "Save"
+  },
+  "policy": {
+    "title": "Your policy",
+    "deductible": "Deductible",
+    "premium": "Premium",
+    "coverStart": "Cover starts on {date}"
+  },
+  "billing": {
+    "charge": "Charge",
+    "nextPayment": "Next payment on {date}"
+  },
+  "errors": {
+    "required": "This field is required"
+  }
+}
