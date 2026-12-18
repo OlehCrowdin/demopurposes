@@ -1,0 +1,20 @@
+{
+  "actions": {
+    "next": "Suivant",
+    "back": "Retour",
+    "save": "Enregistrer"
+  },
+  "policy": {
+    "title": "Votre contrat d’assurance",
+    "deductible": "Franchise",
+    "premium": "Formule Premium",
+    "coverStart": "Votre couverture prend effet le {date}"
+  },
+  "billing": {
+    "charge": "Prélèvement",
+    "nextPayment": "Prochain paiement le {date}"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire"
+  }
+}

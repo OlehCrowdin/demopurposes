@@ -1,0 +1,20 @@
+{
+  "actions": {
+    "next": "Weiter",
+    "back": "Zurück",
+    "save": "Speichern"
+  },
+  "policy": {
+    "title": "Ihre Versicherungspolice",
+    "deductible": "Selbstbeteiligung",
+    "premium": "Premium",
+    "coverStart": "Der Versicherungsschutz beginnt am {date}"
+  },
+  "billing": {
+    "charge": "Charge",
+    "nextPayment": "Nächste Zahlung am {date}"
+  },
+  "errors": {
+    "required": "Dieses Feld ist ein Pflichtfeld"
+  }
+}

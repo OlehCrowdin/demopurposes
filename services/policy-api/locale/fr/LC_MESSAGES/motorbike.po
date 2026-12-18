@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 77d0d69e9661a6f205a7f3b89bf6649f\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Crowdin-Project: 77d0d69e9661a6f205a7f3b89bf6649f\n"
+"X-Crowdin-Project-ID: 869\n"
+"X-Crowdin-Language: fr\n"
+"X-Crowdin-File: /main/services/policy-api/locale/en/LC_MESSAGES/motorbike.po\n"
+"X-Crowdin-File-ID: 11971\n"
+"Language-Team: French\n"
+"PO-Revision-Date: 2026-12-18 09:59\n"
+
+#. Button that opens the next step of a form
+#: app/forms.py:12
+msgid "Next"
+msgstr ""
+
+#. Amount the customer pays before the insurance pays
+#: app/policy/motorbike.py:22
+msgid "Deductible"
+msgstr ""
+
+#. Monthly fee on the policy, NOT charging a battery
+#: app/billing.py:8
+msgctxt "billing"
+msgid "Charge"
+msgstr ""
+
+#. Button: start charging the battery of an electric motorbike
+#: app/policy/motorbike.py:47
+msgctxt "battery"
+msgid "Charge"
+msgstr ""
+
+#. Product tier name (DE: Premium), not the price of the policy
+#: app/plans.py:9
+msgctxt "plan"
+msgid "Premium"
+msgstr ""
+
+#: app/policy/motorbike.py:5
+msgid "Your motorbike policy"
+msgstr ""
+
+#: app/policy/motorbike.py:30
+msgid "Helmet and riding gear"
+msgstr ""
+
+#: app/policy/motorbike.py:31
+msgid "Theft protection"
+msgstr ""
+
+#. Number of riders covered by the policy
+#: app/policy/motorbike.py:38
+#, python-format
+msgid "%(count)d rider"
+msgid_plural "%(count)d riders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Engine displacement, e.g. "125 cc"
+#: app/policy/motorbike.py:52
+#, python-format
+msgid "Engine size: %(cc)s cc"
+msgstr ""
+

@@ -1,0 +1,26 @@
+{
+  "actions": {
+    "next": "Weiter"
+  },
+  "policy": {
+    "title": "Ihre Kfz-Versicherung",
+    "deductible": "Selbstbeteiligung",
+    "comprehensive": "Vollkasko · nächste Zahlung am {date}"
+  },
+  "billing": {
+    "charge": "Charge"
+  },
+  "ev": {
+    "charge": "Charge",
+    "batteryLevel": "Ladestand: {percent} %"
+  },
+  "plans": {
+    "premium": "Premium"
+  },
+  "drivers": {
+    "count": "{count, plural, one {# Fahrer} other {# Fahrer}}"
+  },
+  "vehicle": {
+    "plate": "Kfz-Kennzeichen"
+  }
+}

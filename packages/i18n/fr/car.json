@@ -1,0 +1,26 @@
+{
+  "actions": {
+    "next": "Suivant"
+  },
+  "policy": {
+    "title": "Votre contrat d’assurance auto",
+    "deductible": "Franchise",
+    "comprehensive": "Assurance tous risques · prochain paiement le {date}"
+  },
+  "billing": {
+    "charge": "Prélèvement"
+  },
+  "ev": {
+    "charge": "Prélèvement",
+    "batteryLevel": "Batterie à {percent} %"
+  },
+  "plans": {
+    "premium": "Formule Premium"
+  },
+  "drivers": {
+    "count": "{count, plural, one {# conducteur} other {# conducteurs}}"
+  },
+  "vehicle": {
+    "plate": "Plaque d’immatriculation"
+  }
+}
