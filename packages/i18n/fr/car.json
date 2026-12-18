@@ -1,26 +1,26 @@
 {
   "actions": {
-    "next": "Next"
+    "next": "Suivant"
   },
   "policy": {
-    "title": "Your car policy",
-    "deductible": "Deductible",
-    "comprehensive": "Comprehensive cover · next payment {date}"
+    "title": "Votre contrat d’assurance auto",
+    "deductible": "Franchise",
+    "comprehensive": "Assurance tous risques · prochain paiement le {date}"
   },
   "billing": {
-    "charge": "Charge"
+    "charge": "Prélèvement"
   },
   "ev": {
-    "charge": "Charge",
-    "batteryLevel": "Battery at {percent}%"
+    "charge": "Prélèvement",
+    "batteryLevel": "Batterie à {percent} %"
   },
   "plans": {
-    "premium": "Premium"
+    "premium": "Formule Premium"
   },
   "drivers": {
-    "count": "{count, plural, one {# driver} other {# drivers}}"
+    "count": "{count, plural, one {# conducteur} other {# conducteurs}}"
   },
   "vehicle": {
-    "plate": "Licence plate"
+    "plate": "Plaque d’immatriculation"
   }
 }
