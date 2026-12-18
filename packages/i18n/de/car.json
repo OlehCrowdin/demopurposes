@@ -1,26 +1,26 @@
 {
   "actions": {
-    "next": "Next"
+    "next": "Weiter"
   },
   "policy": {
-    "title": "Your car policy",
-    "deductible": "Deductible",
-    "comprehensive": "Comprehensive cover · next payment {date}"
+    "title": "Ihre Kfz-Versicherung",
+    "deductible": "Selbstbeteiligung",
+    "comprehensive": "Vollkasko · nächste Zahlung am {date}"
   },
   "billing": {
     "charge": "Charge"
   },
   "ev": {
     "charge": "Charge",
-    "batteryLevel": "Battery at {percent}%"
+    "batteryLevel": "Ladestand: {percent} %"
   },
   "plans": {
     "premium": "Premium"
   },
   "drivers": {
-    "count": "{count, plural, one {# driver} other {# drivers}}"
+    "count": "{count, plural, one {# Fahrer} other {# Fahrer}}"
   },
   "vehicle": {
-    "plate": "Licence plate"
+    "plate": "Kfz-Kennzeichen"
   }
 }
