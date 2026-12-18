@@ -12,57 +12,57 @@ msgstr ""
 "X-Crowdin-File: /main/services/policy-api/locale/en/LC_MESSAGES/home.po\n"
 "X-Crowdin-File-ID: 11969\n"
 "Language-Team: German\n"
-"PO-Revision-Date: 2026-12-18 09:59\n"
+"PO-Revision-Date: 2026-12-18 10:08\n"
 
 #. Button that opens the next step of a form
 #: app/forms.py:12
 msgid "Next"
-msgstr ""
+msgstr "Weiter"
 
 #. Amount the customer pays before the insurance pays
 #: app/policy/home.py:24
 msgid "Deductible"
-msgstr ""
+msgstr "Selbstbeteiligung"
 
 #. Monthly fee on the policy, NOT charging a battery
 #: app/billing.py:8
 msgctxt "billing"
 msgid "Charge"
-msgstr ""
+msgstr "Charge"
 
 #. Price of the policy (DE: Beitrag), not a product tier
 #: app/billing.py:15
 msgctxt "price"
 msgid "Premium"
-msgstr ""
+msgstr "Premium"
 
 #: app/policy/home.py:5
 msgid "Your home policy"
-msgstr ""
+msgstr "Ihre Versicherung fürs Zuhause"
 
 #: app/policy/home.py:31
 msgid "Contents insurance"
-msgstr ""
+msgstr "Hausratversicherung"
 
 #: app/policy/home.py:32
 msgid "Water damage"
-msgstr ""
+msgstr "Wasserschäden"
 
 #. Number of rooms in the insured home
 #: app/policy/home.py:40
 #, python-format
 msgid "%(count)d room"
 msgid_plural "%(count)d rooms"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d Zimmer"
+msgstr[1] "%(count)d Zimmer"
 
 #. Sent in the payment reminder email. amount = "€42.50", date = "1 January"
 #: app/emails/reminder.py:18
 #, python-format
 msgid "Your next payment of %(amount)s is due on %(date)s"
-msgstr ""
+msgstr "Ihre nächste Zahlung in Höhe von %(amount)s ist am %(date)s fällig"
 
 #: app/forms.py:30
 msgid "This field is required"
-msgstr ""
+msgstr "Dieses Feld ist ein Pflichtfeld"
 
