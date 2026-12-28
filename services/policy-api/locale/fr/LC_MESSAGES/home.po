@@ -12,7 +12,7 @@ msgstr ""
 "X-Crowdin-File: /main/services/policy-api/locale/en/LC_MESSAGES/home.po\n"
 "X-Crowdin-File-ID: 11969\n"
 "Language-Team: French\n"
-"PO-Revision-Date: 2026-12-18 10:08\n"
+"PO-Revision-Date: 2026-12-28 08:15\n"
 
 #. Button that opens the next step of a form
 #: app/forms.py:12
@@ -28,13 +28,13 @@ msgstr "Franchise"
 #: app/billing.py:8
 msgctxt "billing"
 msgid "Charge"
-msgstr "Prélèvement"
+msgstr "Charge"
 
 #. Price of the policy (DE: Beitrag), not a product tier
 #: app/billing.py:15
 msgctxt "price"
 msgid "Premium"
-msgstr "Formule Premium"
+msgstr "Premium"
 
 #: app/policy/home.py:5
 msgid "Your home policy"
