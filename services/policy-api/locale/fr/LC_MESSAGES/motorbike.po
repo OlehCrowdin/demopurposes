@@ -12,7 +12,7 @@ msgstr ""
 "X-Crowdin-File: /main/services/policy-api/locale/en/LC_MESSAGES/motorbike.po\n"
 "X-Crowdin-File-ID: 11971\n"
 "Language-Team: French\n"
-"PO-Revision-Date: 2026-12-18 10:08\n"
+"PO-Revision-Date: 2026-12-28 08:15\n"
 
 #. Button that opens the next step of a form
 #: app/forms.py:12
@@ -28,19 +28,19 @@ msgstr "Franchise"
 #: app/billing.py:8
 msgctxt "billing"
 msgid "Charge"
-msgstr "Prélèvement"
+msgstr "Charge"
 
 #. Button: start charging the battery of an electric motorbike
 #: app/policy/motorbike.py:47
 msgctxt "battery"
 msgid "Charge"
-msgstr "Prélèvement"
+msgstr "Charge"
 
 #. Product tier name (DE: Premium), not the price of the policy
 #: app/plans.py:9
 msgctxt "plan"
 msgid "Premium"
-msgstr "Formule Premium"
+msgstr "Premium"
 
 #: app/policy/motorbike.py:5
 msgid "Your motorbike policy"
