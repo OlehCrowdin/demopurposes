@@ -7,11 +7,11 @@
   "policy": {
     "title": "Votre contrat d’assurance",
     "deductible": "Franchise",
-    "premium": "Formule Premium",
+    "premium": "Premium",
     "coverStart": "Votre couverture prend effet le {date}"
   },
   "billing": {
-    "charge": "Prélèvement",
+    "charge": "Charge",
     "nextPayment": "Prochain paiement le {date}"
   },
   "errors": {
