@@ -8,14 +8,14 @@
     "comprehensive": "Assurance tous risques · prochain paiement le {date}"
   },
   "billing": {
-    "charge": "Prélèvement"
+    "charge": "Charge"
   },
   "ev": {
-    "charge": "Prélèvement",
+    "charge": "Charge",
     "batteryLevel": "Batterie à {percent} %"
   },
   "plans": {
-    "premium": "Formule Premium"
+    "premium": "Premium"
   },
   "drivers": {
     "count": "{count, plural, one {# conducteur} other {# conducteurs}}"
@@ -26,7 +26,7 @@
   "🇮🇳": "🇮🇳",
   "Customer": "Client",
   "View Profile": "Voir le profil",
-  "ALISON ID: 199232067": "IDENTIFIANT ALISON : 199232067 ",
+  "ALISON ID: 199232067": "ID ALISON : 199232067 ",
   "YOUR DASHBOARD": "VOTRE TABLEAU DE BORD",
   "Courses &amp; Certificates": "Cours &amp; certificats",
   "Stats &amp; Activity": "Statistiques &amp; activité",
@@ -37,28 +37,28 @@
   "Stats and Activity": "Statistiques et activité",
   "You’re building skills, growing your potential, &amp; making great progress": {
     " See how far you’ve come and get inspired for what’s next": {
-      "": "Vous développez vos compétences, élargissez vos horizons &amp; faites de beaux progrès. Voyez le chemin parcouru et trouvez l’inspiration pour la suite."
+      "": "Vous développez vos compétences, cultivez votre potentiel et faites de grands progrès. Voyez le chemin parcouru et trouvez l’inspiration pour la suite."
     }
   },
   "12": "12",
-  "Skills In Progress": "Compétences en cours d’acquisition",
+  "Skills In Progress": "Compétences en cours",
   "You're actively developing 12 skills": {
     " Learners in your country typically have 8 skills": {
-      " Keep building your expertise!": "Vous développez actuellement 12 compétences. Dans votre pays, les apprenants en développent généralement 8. Continuez à approfondir votre expertise !"
+      " Keep building your expertise!": "Vous développez activement 12 compétences. Dans votre pays, les apprenants en ont généralement 8. Continuez à renforcer votre expertise !"
     }
   },
-  "Continue Learning": "Reprendre les cours",
+  "Continue Learning": "Continuer à apprendre",
   "1 of 2": "1 sur 2",
   "Courses Completed": "Cours terminés",
-  "12,000+": "12 000+",
-  "Jobs Matches": "Offres compatibles",
+  "12,000+": "12 000+",
+  "Jobs Matches": "Emplois compatibles",
   "3 Days": "3 jours",
   "Current Streak": "Série en cours",
   "Your Career Growth": "Votre évolution professionnelle",
-  "Verified Skills": "Compétences vérifiées",
+  "Verified Skills": "Compétences validées",
   "5/12": "5/12",
   "You’ve <b>verified 5 skills</b> so far, joining 8,500 learners building expertise in the same areas": {
-    "": "Vous avez déjà <b>validé 5 compétences</b> et rejoignez 8 500 apprenants qui se perfectionnent dans les mêmes domaines."
+    "": "Vous avez déjà <b>validé 5 compétences</b> et rejoignez 8 500 apprenants qui développent leur expertise dans les mêmes domaines."
   },
   "Professional Profile": "Profil professionnel",
   "70%": "70 %",
@@ -72,11 +72,11 @@
   "Total Complete": "Évaluations terminées",
   "1/6": "1/6",
   "You’ve completed 1/6 assessments!<span id=\"0\"> You’re among 300,000 professionals unlocking deeper insights into their abilities": {
-    "  </span>": "Vous avez terminé 1 évaluation sur 6 !<span id=\"0\"> Vous faites partie des 300 000 professionnels qui apprennent à mieux connaître leurs aptitudes.  </span>"
+    "  </span>": "Vous avez terminé 1 évaluation sur 6 !<span id=\"0\"> Vous faites partie des 300 000 professionnels qui apprennent à mieux connaître leurs aptitudes.  </span>"
   },
   "Verbal Aptitude Test": "Test d’aptitude verbale",
   "Start Now": "Commencer",
-  "Abstract Aptitude Test": "Test de raisonnement abstrait",
+  "Abstract Aptitude Test": "Test d’aptitude au raisonnement abstrait",
   "English Proficiency Test": "Test de niveau d’anglais",
   "Workplace Personality \u2028Assessment": "Évaluation de la personnalité \u2028au travail",
   "Welliba Mental Health \u2028Assessment": "Évaluation de la santé mentale \u2028par Welliba",
@@ -109,18 +109,18 @@
   "Languages": "Langues",
   "⭐ <span id=\"0\">Information Technology, Personal Development </span><span id=\"1\">and</span><span id=\"2\"> Languages</span> is your fastest-growing area of progress": {
     " <span id=\"3\">23,000 other learners</span> are also growing with you in this field": {
-      "": "⭐ <span id=\"0\">Informatique, développement personnel </span><span id=\"1\">et</span><span id=\"2\"> langues</span> : c’est dans ces domaines que vous progressez le plus vite. <span id=\"3\">23 000 autres apprenants</span> y développent aussi leurs compétences."
+      "": "⭐ <span id=\"0\">Informatique, Développement personnel </span><span id=\"1\">et</span><span id=\"2\"> Langues</span> : c’est dans ces domaines que vous progressez le plus vite. <span id=\"3\">23 000 autres apprenants</span> y progressent aussi avec vous."
     }
   },
   "Your Learning Metrics": "Vos indicateurs d’apprentissage",
   "All Time": "Depuis le début",
   "Worldwide": "Monde entier",
   "Avg": {
-    " Learner": "Moyenne",
-    " Course Assessment Score": "Score moyen aux évaluations des cours"
+    " Learner": "Moy. apprenants",
+    " Course Assessment Score": "Score moyen aux évaluations de cours"
   },
   "You": "Vous",
-  "Course Start to Completion Rate": "Taux de completion des cours commencés",
+  "Course Start to Completion Rate": "Taux d’achèvement des cours commencés",
   "44%": "44 %",
   "41%": "41 %",
   "88%": "88 %",
@@ -128,12 +128,12 @@
   "Set A Weekly Study Reminder": "Programmez un rappel d’étude hebdomadaire",
   "Study reminders boost course completion by 14%": {
     " Set yours to stay on track": {
-      "": "Les rappels d’étude augmentent de 14 % la part des cours terminés. Activez-les pour garder le rythme."
+      "": "Les rappels d’étude augmentent de 14 % la part des cours terminés. Programmez les vôtres pour garder le rythme."
     }
   },
-  "Set Study Reminders": "Programmer des rappels",
-  "Discover Careers": "Explorer les métiers",
+  "Set Study Reminders": "Programmer des rappels d’étude",
+  "Discover Careers": "Découvrir les métiers",
   "More": "Plus",
   "Claim Your Certificates": "Obtenir vos certificats",
-  "EMPOWER YOURSELF": "PRENEZ LES DEVANTS"
+  "EMPOWER YOURSELF": "RÉVÉLEZ VOTRE POTENTIEL"
 }
